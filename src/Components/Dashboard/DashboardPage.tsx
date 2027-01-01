@@ -2,10 +2,10 @@ import { useState, useMemo } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import leafInspection from "../../assets/Leaf inspection photo.svg"
-import soilandseedling from "../../assets/Soil and Seedling photo.svg"
+import soilandseedling from "../../assets/Soil and seedling photo.svg"
 import stormoverfarm from "../../assets/Storm over farm photo.svg"
 import mandi from "../../assets/Mandi produce photo.svg"
-import dripIrrigation from "../../assets/Drip Irrigation photo.svg"
+import dripIrrigation from "../../assets/Drip irrigation photo.svg"
 import pestAndWeed from "../../assets/Crop pest inspection photo.png"
 import WeatherAlert from "./WeatherAlert";
 import Highlights from "./Highlights";
